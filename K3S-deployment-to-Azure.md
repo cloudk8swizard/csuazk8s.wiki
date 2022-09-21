@@ -49,9 +49,9 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 
 ### Setup the following Github secrets
 
-* Steps to create Github secrets:
+* Steps to create Github Actions secrets:
 ```
-https://docs.github.com/en/codespaces/managing-codespaces-for-your-organization/managing-encrypted-secrets-for-your-repository-and-organization-for-github-codespaces#adding-secrets-for-a-repository
+https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-encrypted-secrets-for-a-repository
 ```
 
 * Create the following secrets. Replace the values with your own information:
