@@ -10,14 +10,12 @@ https://github.com/cloudk8swizard/csuazk8s/wiki/Labs-prerequisites
 
 ### Import this Github repository
 
-* Steps to import the repository
-
+* Steps to import the repository:
 ```
 https://docs.github.com/en/get-started/importing-your-projects-to-github/importing-source-code-to-github/importing-a-repository-with-github-importer
 ```
 
 * Repository to import ("Your old repository's clone URL"):
-
 ```
 https://github.com/cloudk8swizard/csuazk8s.git
 ```
@@ -25,19 +23,22 @@ _The new repository should be "internal" or "private"_
 
 ### Get your Azure Active Directory Tenant ID
 
+* Steps to import the repository:
 ```
 https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
 ```
 
+* Copy and save the output since you will need it in next steps.
+
 ### Create a Service Principal with contributor role in your Azure subscription
 
-* Create a Password-based authentication Service Principal
-
+* Create a Password-based authentication Service Principal:
 ```
 https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#password-based-authentication
 ```
 _Make sure you select the role "contributor"_
 
+_Example:_
 ```
 az ad sp create-for-rbac --name <yourServicePrincipalName> \
                          --role contributor \
@@ -48,14 +49,12 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 
 ### Setup the following Github secrets
 
-* Steps to create Github secrets
-
+* Steps to create Github secrets:
 ```
-https://docs.github.com/en/codespaces/managing-codespaces-for-your-organization/managing-encrypted-secrets-for-your-repository-and-organization-for-github-codespaces
+https://docs.github.com/en/codespaces/managing-codespaces-for-your-organization/managing-encrypted-secrets-for-your-repository-and-organization-for-github-codespaces#adding-secrets-for-a-repository
 ```
 
 * Create the following secrets. Replace the values with your own information:
-
 > * azure_subscription_id = (Your Microsoft Azure Subscription ID)
 > * azure_client_id = "appId" value of the Service Principal. (Microsoft Azure Client ID).
 > * azure_client_secret = "password" value of the Service Principal. (Microsoft Azure Client Secret).
