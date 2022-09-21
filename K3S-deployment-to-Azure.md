@@ -16,7 +16,7 @@ https://github.com/cloudk8swizard/csuazk8s/wiki/Labs-prerequisites
 https://docs.github.com/en/get-started/importing-your-projects-to-github/importing-source-code-to-github/importing-a-repository-with-github-importer
 ```
 
-* Repository to import
+* Repository to import ("Your old repository's clone URL"):
 
 ```
 https://github.com/cloudk8swizard/csuazk8s.git
