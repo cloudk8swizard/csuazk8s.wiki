@@ -23,6 +23,12 @@ https://github.com/cloudk8swizard/csuazk8s.git
 ```
 _The new repository should be "internal" or "private"_
 
+### Get your Azure Active Directory Tenant ID
+
+```
+https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
+```
+
 ### Create a Service Principal with contributor role in your Azure subscription
 
 * Create a Password-based authentication Service Principal
