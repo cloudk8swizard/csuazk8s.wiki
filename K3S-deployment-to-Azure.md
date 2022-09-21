@@ -42,7 +42,7 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 
 ### Setup the following Github secrets
 
-* Steps to create secrets
+* Steps to create Github secrets
 
 ```
 https://docs.github.com/en/codespaces/managing-codespaces-for-your-organization/managing-encrypted-secrets-for-your-repository-and-organization-for-github-codespaces
@@ -50,13 +50,13 @@ https://docs.github.com/en/codespaces/managing-codespaces-for-your-organization/
 
 * Create the following secrets. Replace the values with your own information:
 
-> * azure_subscription_id = Your Microsoft Azure Subscription ID
-> * azure_client_id = Microsoft Azure Client ID. appId of the Service Principal.
-> * azure_client_secret = Microsoft Azure Client Secret. password of the Service Principal.
-> * azure_tenant_id = Microsoft Azure Tenant ID. Azure Active Directory Tenant ID.
-> * rancher_server_admin_password = Admin password for created Rancher server.
-> * prefix = Prefix for all created resources.
-> * instance_type = Compute instance size used, minimum "Standard_DS4_v2".
+> * azure_subscription_id = (Your Microsoft Azure Subscription ID)
+> * azure_client_id = "appId" value of the Service Principal. (Microsoft Azure Client ID).
+> * azure_client_secret = "password" value of the Service Principal. (Microsoft Azure Client Secret).
+> * azure_tenant_id = Paste the Azure Active Directory Tenant ID number. (Microsoft Azure Tenant ID).
+> * rancher_server_admin_password = XXXXXXX .(Admin password for created Rancher server).
+> * prefix = XXX. (Prefix for all created resources).
+> * instance_type = "Standard_DS4_v2". (Compute instance size used, minimum size "Standard_DS4_v2").
 
 ### Enable Github Actions 
 
