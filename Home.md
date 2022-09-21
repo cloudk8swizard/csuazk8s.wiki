@@ -4,4 +4,6 @@
 
 ### Follow the Step by Step Deployment Guide:
 
+```
 https://github.com/cloudk8swizard/csuazk8s/wiki/K3S-deployment-in-Azure
+```
