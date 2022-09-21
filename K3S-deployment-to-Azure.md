@@ -54,7 +54,16 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-encrypted-secrets-for-a-repository
 ```
 
-* Create the following secrets. Replace the values with your own information:
+1. Go to your Github Organization and select your repository
+2. Under your repository name, click  "Settings".
+3. In the left sidebar, expand "Secrets".
+4. In the left sidebar, click "Actions".
+5. Click "New repository secret".
+6. Type a name for your secret in the Name input box.
+7. Enter the value for your secret.
+8. Click Add secret.
+
+* Repeat the previous steps to create the following secrets. Replace the values with your own information:
 > * azure_subscription_id = (Your Microsoft Azure Subscription ID)
 > * azure_client_id = "appId" value of the Service Principal. (Microsoft Azure Client ID).
 > * azure_client_secret = "password" value of the Service Principal. (Microsoft Azure Client Secret).
