@@ -1,6 +1,6 @@
-# In this guide you will see high level steps to deploy a K3S environment in Azure using Github actions and Terraform.
+# In this guide you will follow the high level steps to deploy a K3S environment in Azure using Github Actions and Terraform.
 
-### This lab is to be used in development environments.
+### This lab is to be used in development environments only.
 
 ## Setup your Github environment
 
