@@ -35,10 +35,14 @@ https://code.visualstudio.com/docs/azure/kubernetes
 https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml
 ```
 
-## Setup your Github environment
-
-### Create a github account
+## A Github environment:
 
 ```
 https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account
+```
+
+## An Azure account with admin role permissions:
+
+```
+https://learn.microsoft.com/en-us/dotnet/azure/create-azure-account
 ```
