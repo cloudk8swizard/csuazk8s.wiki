@@ -105,11 +105,12 @@ workload_node_ip = "YY.YY.YY.YY"
 ### Follow these instructions to access your K3S GUI environment in Azure
 
 1. Open a browser and paste the "rancher_server_url"
-> If you are using a Secure Azure environment and get an "ERR_CONNECTION_TIMED_OUT" when accessing the website, your policies might have deleted the NSG rules required to access the environment. If that is the case, make sure you open the following ports: **TCP-443** and **TCP-6443**. More information in the following site:
+> If you are using a Secure Azure environment and get an "ERR_CONNECTION_TIMED_OUT" when accessing the "rancher_server_url" website, your policies might have deleted the NSG rules required to access the environment. If that is the case, make sure you manually open the following ports: **TCP-443** and **TCP-6443**. More information in the following site:
 ```
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/nsg-quickstart-portal#create-an-inbound-security-rule
 ```
 
+1. d
 
 * Follow these steps to download a Kubeconfig file:
 
