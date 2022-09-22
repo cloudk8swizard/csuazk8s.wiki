@@ -12,22 +12,22 @@ https://learn.microsoft.com/en-us/windows/wsl/install
 https://ubuntu.com/wsl
 ```
 
-* Azure CLI:
+* **Azure CLI:**
 ```
 https://learn.microsoft.com/en-us/cli/azure/install-azure-cli
 ```
 
-* GIT:
+* **GIT:**
 ```
 https://git-scm.com/downloads
 ```
 
-* Visual Studio Code:
+* **Visual Studio Code:**
 ```
 https://code.visualstudio.com/
 ```
 
-* Visual Studio Code Extensions:
+* **Visual Studio Code Extensions:**
 ```
 https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack
 https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
@@ -43,18 +43,18 @@ https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-ne
 
 ## An Azure requirements:
 
-* Create an Azure account
+* **Create an Azure account**
 ```
 https://learn.microsoft.com/en-us/dotnet/azure/create-azure-account
 ```
 
-* Get your Azure Active Directory "Tenant ID":
+* **Get your Azure Active Directory "Tenant ID":**
 ```
 https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
 ```
 _Copy and save the output. Will be needed in the K3S deployment guide._
 
-* Get your Azure "Subscription ID":
+* **Get your Azure "Subscription ID":**
 ```
 https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id#find-your-azure-subscription
 ```
@@ -77,4 +77,12 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 > * Replace the "yourServicePrincipalName" value with a "Service Provider" name of your choice.
 > * Replace the "yourSubscriptionID" value with your Azure "Subscription ID".
 
-  3. Copy and save the output. Will be needed in the K3S deployment guide.
+  3. Copy and save the output. Will be needed in the K3S deployment guide:
+```
+{
+  "appId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXX",
+  "displayName": "XXXXXXX",
+  "password": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "tenant": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXX"
+}
+```
