@@ -23,9 +23,18 @@ _The new repository should be "internal" or "private"_
 
 ### Get your Azure Active Directory Tenant ID
 
-* Steps to import the repository:
+* Steps to find your Tenant ID:
 ```
 https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
+```
+
+* Copy and save the output since you will need it in next steps.
+
+### Get your Azure Subscription ID:
+
+* Steps to find your Subscription ID:
+```
+https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id#find-your-azure-subscription
 ```
 
 * Copy and save the output since you will need it in next steps.
