@@ -1,1 +1,1 @@
-Add your suggestions
+Add your suggestions by opening a discussion: https://github.com/cloudk8swizard/csuazk8s/discussions
