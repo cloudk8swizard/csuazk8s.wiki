@@ -69,11 +69,11 @@ https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azu
 
   1. CLI example: Login to Azure Shell or your local CLI with Azure tools
   2. CLI example: Run the following command:
-```
+`
 az ad sp create-for-rbac --name <yourServicePrincipalName> \
                          --role contributor \
                          --scopes /subscriptions/<yourSubscriptionID>
-```
+`
 > * Replace the "yourServicePrincipalName" value with a "Service Provider" name of your choice.
 > * Replace the "yourSubscriptionID" value with your Azure "Subscription ID".
 
