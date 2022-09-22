@@ -21,40 +21,11 @@ https://github.com/cloudk8swizard/csuazk8s.git
 ```
 _The new repository should be "internal" or "private"_
 
-### Get your Azure Active Directory Tenant ID
+### Get your Azure Active Directory "Tenant ID" (Check "Labs prerequisites" for the specific steps)
 
-* Steps to find your Tenant ID:
-```
-https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
-```
+### Get your Azure "Subscription ID" (Check "Labs prerequisites" for the specific steps)
 
-* Copy and save the output since you will need it in next steps.
-
-### Get your Azure Subscription ID:
-
-* Steps to find your Subscription ID:
-```
-https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id#find-your-azure-subscription
-```
-
-* Copy and save the output since you will need it in next steps.
-
-### Create a Service Principal with contributor role in your Azure subscription
-
-* Create a Password-based authentication Service Principal:
-```
-https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#password-based-authentication
-```
-_Make sure you select the role "contributor"_
-
-_Example:_
-```
-az ad sp create-for-rbac --name <yourServicePrincipalName> \
-                         --role contributor \
-                         --scopes /subscriptions/<yourSubscriptionID>/resourceGroups/<yourResourceGroupName>
-```
-
-* Copy and save the output since you will need it in next steps
+### Get the "Service Principal" values (Check "Labs prerequisites" for the specific steps)
 
 ### Setup the following Github secrets
 
@@ -64,7 +35,7 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
 ```
 
 1. Go to your Github Organization and select your repository
-2. Under your repository name, click  "Settings".
+2. Under your repository name, click "Settings".
 3. In the left sidebar, expand "Secrets".
 4. In the left sidebar, click "Actions".
 5. Click "New repository secret".
@@ -73,13 +44,13 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
 8. Click Add secret.
 
 * Repeat the previous steps to create the following secrets. Replace the values with your own information:
-> * azure_subscription_id = (Your Microsoft Azure Subscription ID)
-> * azure_client_id = "appId" value of the Service Principal. (Microsoft Azure Client ID).
-> * azure_client_secret = "password" value of the Service Principal. (Microsoft Azure Client Secret).
-> * azure_tenant_id = Paste the Azure Active Directory Tenant ID number. (Microsoft Azure Tenant ID).
-> * rancher_server_admin_password = XXXXXXX .(Admin password for created Rancher server).
-> * prefix = XXX. (Prefix for all created resources).
-> * instance_type = "Standard_DS4_v2". (Compute instance size used, minimum size "Standard_DS4_v2").
+> * **azure_subscription_id** = "Subscription ID" (value of your Microsoft Azure Subscription ID)
+> * azure_client_id = "appId" (value of the Service Principal ID)
+> * azure_client_secret = "password" (value of the Service Principal password)
+> * azure_tenant_id = "Tenant ID" (value of your Azure Active Directory Tenant ID)
+> * rancher_server_admin_password = XXXXXXX (Add a password for the admin user of the Rancher server)
+> * prefix = XXX (Add a prefix. Will be used before the name of all created resources)
+> * instance_type = "Standard_DS4_v2" (Compute instance size used, minimum size "Standard_DS4_v2")
 
 ### Enable Github Actions 
 
