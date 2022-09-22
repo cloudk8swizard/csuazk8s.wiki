@@ -53,6 +53,7 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
   _Remove the quotes ("") when entering the value in the "Secret" input box_
 
 ### Enable Github Actions 
+
 ```
 https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#managing-github-actions-permissions-for-your-repository
 ```
@@ -78,23 +79,24 @@ _Allow the GitHub Action run for several minutes until the workflow finish befor
 
 1. Go to your Github Organization and select your repository
 1. Under your repository name, click "Actions"
-1. Click workflow "Deploy K3S in Azure using Github and Terraform"
-1. Click the last workflow job under the "workflow run" section (will have the job name "Deploy K3S in Azure using Github and Terraform")
-1. Click "Terraform Apply" step
-1. Go to the end of the step output
-1. Copy and save the following section:
+1. Click the workflow "Deploy K3S in Azure using Github and Terraform"
+1. Click the last workflow job under the "workflow run" section (will have the name "Deploy K3S in Azure using Github and Terraform")
+1. In the left sidebar under "Summary" -> "Jobs", Click "Terraform rancher/azure" job
+1. In the right side, scroll down and expand the step "Terraform Apply"
+1. Under the step "Terraform Apply", scroll down to the bottom until you find the string "Outputs" (should be around line 707)
+1. Copy and save the section with the following details (should be around line 709):
 
 ```
-rancher_node_ip = "<k3s-master-public-ip>"
-rancher_server_url = "https://rancher.<k3s-master-public-ip>.sslip.io/"
+rancher_node_ip = "XX.XX.XX.XX"
+rancher_server_url = "https://rancher.XX.XX.XX.XX.sslip.io/"
 windows-workload-ips = []
-workload_node_ip = "k3s-worker-public-ip"
+workload_node_ip = "YY.YY.YY.YY"
 ```
 
-### Login to Azure and validate that you have a new Resource group with the following name schema
+### Log into Azure and validate that you have a new Resource group with the following name schema
 
 ```
-<prefix>-rancher-quickstart
+<your-prefix>-rancher-quickstart
 ```
 
 ## Access your K3S environment
