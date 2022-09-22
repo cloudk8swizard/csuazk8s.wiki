@@ -34,13 +34,13 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
 ```
 
 1. Go to your Github Organization and select your repository
-2. Under your repository name, click "Settings".
-3. In the left sidebar, expand "Secrets".
-4. In the left sidebar, click "Actions".
-5. Click "New repository secret".
-6. Type a name for your secret in the "Name" input box.
-7. Enter the value for your secret in the "Secret" input box.
-8. Click "Add secret".
+1. Under your repository name, click "Settings".
+1. In the left sidebar, expand "Secrets".
+1. In the left sidebar, click "Actions".
+1. Click "New repository secret".
+1. Type a name for your secret in the "Name" input box.
+1. Enter the value for your secret in the "Secret" input box.
+1. Click "Add secret".
 
 * Repeat the previous steps to create the following secrets. Replace the values with your own information:
 > * **azure_subscription_id** = "Subscription ID" (value of your Microsoft Azure Subscription ID)
@@ -77,12 +77,12 @@ https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-f
 
 1. Go to your Github Organization and select your repository
 1. Under your repository name, click "Actions"
-2. Click workflow "Deploy K3S in Azure using Github and Terraform".
-3. Click the last workflow job.
-4. Click job "Terraform rancher/azure".
-5. Click "Terraform Apply" step.
-6. Go to the end of the step output.
-7. Copy and save the following section:
+1. Click workflow "Deploy K3S in Azure using Github and Terraform".
+1. Click the last workflow job.
+1. Click job "Terraform rancher/azure".
+1. Click "Terraform Apply" step.
+1. Go to the end of the step output.
+1. Copy and save the following section:
 
 ```
 rancher_node_ip = "<k3s-master-public-ip>"
