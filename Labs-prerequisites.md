@@ -1,33 +1,38 @@
 # Before executing the laboratories, make sure you have the following prerequisites
 
-## The following tools are required if working in a Windows environment:
+## The following tools are required if working in a Windows environment
 
-* **Windows Subsystem for Linux:**
+* **Windows Subsystem for Linux**
 ```
 https://learn.microsoft.com/en-us/windows/wsl/install
 ```
 
-* **A linux distribution for your WSL:**
+* **A linux distribution for your WSL**
 ```
 https://ubuntu.com/wsl
 ```
 
-* **Azure CLI:**
+* **Azure CLI**
 ```
 https://learn.microsoft.com/en-us/cli/azure/install-azure-cli
 ```
 
-* **GIT:**
+* **GIT**
 ```
 https://git-scm.com/downloads
 ```
 
-* **Visual Studio Code:**
+* **kubectl**
+```
+https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+```
+
+* **Visual Studio Code**
 ```
 https://code.visualstudio.com/
 ```
 
-* **Visual Studio Code Extensions:**
+* **Visual Studio Code Extensions**
 ```
 https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack
 https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
@@ -35,32 +40,32 @@ https://code.visualstudio.com/docs/azure/kubernetes
 https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml
 ```
 
-## A Github environment:
+## Create a GitHub environment
 
 ```
 https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account
 ```
 
-## Azure requirements:
+## Azure requirements
 
 * **Create an Azure account**
 ```
 https://learn.microsoft.com/en-us/dotnet/azure/create-azure-account
 ```
 
-* **Get your Azure Active Directory "Tenant ID":**
+* **Get your Azure Active Directory "Tenant ID"**
 ```
 https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
 ```
 _Copy and save the output. Will be needed in the K3S deployment guide._
 
-* **Get your Azure "Subscription ID":**
+* **Get your Azure "Subscription ID"**
 ```
 https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id#find-your-azure-subscription
 ```
 _Copy and save the output. Will be needed in the K3S deployment guide._
 
-* Create a "Service Principal" (SP) with contributor role in your Azure subscription:
+* **Create a "Service Principal" (SP) with contributor role in your Azure subscription**
   - Create a Password-based authentication Service Principal:
 ```
 https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#password-based-authentication
