@@ -3,7 +3,6 @@
 ### This lab is to be used in development environments only.
 
 ## Make sure you have all prerequisites needed to follow this guide:
-
 ```
 https://github.com/cloudk8swizard/csuazk8s/wiki/Labs-prerequisites
 ```
@@ -39,36 +38,45 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
 3. In the left sidebar, expand "Secrets".
 4. In the left sidebar, click "Actions".
 5. Click "New repository secret".
-6. Type a name for your secret in the Name input box.
-7. Enter the value for your secret.
-8. Click Add secret.
+6. Type a name for your secret in the "Name" input box.
+7. Enter the value for your secret in the "Secret" input box.
+8. Click "Add secret".
 
 * Repeat the previous steps to create the following secrets. Replace the values with your own information:
 > * **azure_subscription_id** = "Subscription ID" (value of your Microsoft Azure Subscription ID)
-> * azure_client_id = "appId" (value of the Service Principal ID)
-> * azure_client_secret = "password" (value of the Service Principal password)
-> * azure_tenant_id = "Tenant ID" (value of your Azure Active Directory Tenant ID)
-> * rancher_server_admin_password = XXXXXXX (Add a password for the admin user of the Rancher server)
-> * prefix = XXX (Add a prefix. Will be used before the name of all created resources)
-> * instance_type = "Standard_DS4_v2" (Compute instance size used, minimum size "Standard_DS4_v2")
+> * **azure_client_id** = "appId" (value of the Service Principal ID)
+> * **azure_client_secret** = "password" (value of the Service Principal password)
+> * **azure_tenant_id** = "Tenant ID" (value of your Azure Active Directory Tenant ID)
+> * **rancher_server_admin_password** = "XXXXXXX" (Add a password for the admin user of the Rancher server)
+> * **prefix** = "XXX" (Add a prefix. Will be used before the name of all created resources)
+> * **instance_type** = "Standard_DS4_v2" (Compute instance size used, minimum size "Standard_DS4_v2")
+  _Remove the quotes ("") when entering the value in the "Secret" input box_
 
 ### Enable Github Actions 
 
-* Select option "Allow actions created by GitHub"
-
+* Select option "Allow actions created by GitHub":
 ```
-https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository
+https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#managing-github-actions-permissions-for-your-repository
 ```
 
-### Execute workflow
+1. Go to your Github Organization and select your repository
+1. Under your repository name, click "Settings".
+1. In the left sidebar, expand "Actions".
+1. In the left sidebar, click "General".
+1. Under "Actions permissions", select "Allow all actions and reusable workflows".
+1. Under "Actions permissions", click "Save"
 
-1. Go to Github "Actions"
-2. Select workflow "Deploy K3S in Azure using Github and Terraform"
-3. Click button "Run workflow"
+### Execute the action workflow
 
-### Check the output of action step "Terraform Apply"
+1. Go to your Github Organization and select your repository
+1. Under your repository name, click "Actions"
+1. Click the workflow name "Deploy K3S in Azure using Github and Terraform"
+1. In the right section of the workflow, click the button "Run workflow"
 
-1. Go to Github "Actions".
+### Get the information of your new K3S environment in Azure
+
+1. Go to your Github Organization and select your repository
+1. Under your repository name, click "Actions"
 2. Click workflow "Deploy K3S in Azure using Github and Terraform".
 3. Click the last workflow job.
 4. Click job "Terraform rancher/azure".
