@@ -7,7 +7,7 @@
 https://github.com/cloudk8swizard/csuazk8s/wiki/Labs-prerequisites
 ```
 
-### Import this Github repository
+### Import this Github repository to your own Organization
 
 * Steps to import the repository:
 ```
@@ -53,11 +53,10 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
   _Remove the quotes ("") when entering the value in the "Secret" input box_
 
 ### Enable Github Actions 
-
-* Select option "Allow actions created by GitHub":
 ```
 https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#managing-github-actions-permissions-for-your-repository
 ```
+_Select option "Allow all actions and reusable workflows"_
 
 1. Go to your Github Organization and select your repository
 1. Under your repository name, click "Settings".
