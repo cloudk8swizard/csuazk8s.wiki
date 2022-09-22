@@ -65,12 +65,11 @@ https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id#
 ```
 _Copy and save the output. Will be needed in the K3S deployment guide._
 
-* **Create a "Service Principal" (SP) with contributor role in your Azure subscription**
+* **Create a "Service Principal" (SP) with Contributor role in your Azure subscription**
   - Create a Password-based authentication Service Principal:
 ```
 https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#password-based-authentication
 ```
-    _Make sure you select the role "contributor"_
 
   1. CLI example: Login to Azure Shell or your local CLI with Azure tools
   2. CLI example: Run the following command:
