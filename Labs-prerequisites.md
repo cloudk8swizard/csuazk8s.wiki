@@ -41,7 +41,7 @@ https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml
 https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account
 ```
 
-## An Azure requirements:
+## Azure requirements:
 
 * **Create an Azure account**
 ```
