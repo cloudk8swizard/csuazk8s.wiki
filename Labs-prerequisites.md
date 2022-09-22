@@ -68,7 +68,7 @@ https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azu
   _Make sure you select the role "contributor"_
 
   1. CLI example: Login to Azure Shell or your local CLI with Azure tools
-  1. CLI example: Run the following command:
+  2. CLI example: Run the following command:
 ```
 az ad sp create-for-rbac --name <yourServicePrincipalName> \
                          --role contributor \
@@ -77,7 +77,7 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 > * Replace the "yourServicePrincipalName" value with a "Service Provider" name of your choice.
 > * Replace the "yourSubscriptionID" value with your Azure "Subscription ID".
 
-  1. Copy and save the output. Will be needed in the K3S deployment guide:
+  3. Copy and save the output. Will be needed in the K3S deployment guide:
 ```
 {
   "appId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXX",
