@@ -65,7 +65,8 @@ _Copy and save the output. Will be needed in the K3S deployment guide._
 ```
 https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#password-based-authentication
 ```
-_Make sure you select the role "contributor"_
+  _Make sure you select the role "contributor"_
+
   2. CLI example: Login to Azure Shell or your local CLI with Azure tools
   3. CLI example: Run the following command:
 ```
