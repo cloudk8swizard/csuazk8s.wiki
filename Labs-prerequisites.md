@@ -2,27 +2,27 @@
 
 ## The following tools are required if working in a Windows environment:
 
-* Windows Subsystem for Linux
+* Windows Subsystem for Linux:
 ```
 https://learn.microsoft.com/en-us/windows/wsl/install
 ```
 
-* A linux distribution for your WSL
+* A linux distribution for your WSL:
 ```
 https://ubuntu.com/wsl
 ```
 
-* Azure CLI
+* Azure CLI:
 ```
 https://learn.microsoft.com/en-us/cli/azure/install-azure-cli
 ```
 
-* GIT
+* GIT:
 ```
 https://git-scm.com/downloads
 ```
 
-* Visual Studio Code
+* Visual Studio Code:
 ```
 https://code.visualstudio.com/
 ```
@@ -41,8 +41,38 @@ https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml
 https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account
 ```
 
-## An Azure account with admin role permissions:
+## An Azure requirements:
 
+* Create an Azure account
 ```
 https://learn.microsoft.com/en-us/dotnet/azure/create-azure-account
 ```
+
+* Get your Azure Active Directory "Tenant ID":
+```
+https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-how-to-find-tenant
+```
+_Copy and save the output. Will be needed in the K3S deployment guide._
+
+* Get your Azure "Subscription ID":
+```
+https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id#find-your-azure-subscription
+```
+_Copy and save the output. Will be needed in the K3S deployment guide._
+
+* Create a "Service Principal" (SP) with contributor role in your Azure subscription:
+    1. Create a Password-based authentication Service Principal:
+```
+https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli#password-based-authentication
+```
+_Make sure you select the role "contributor"_
+    2. CLI example: Login to Azure Shell or your local CLI with Azure tools
+    3. CLI example: Run the following command:
+```
+az ad sp create-for-rbac --name <yourServicePrincipalName> \
+                         --role contributor \
+                         --scopes /subscriptions/<yourSubscriptionID>
+```
+> Replace the <yourServicePrincipalName> with a "Service Provider" name of your choice.
+> Replace the <yourSubscriptionID> with your Azure "Subscription ID".
+    4. Copy and save the output. Will be needed in the K3S deployment guide.
