@@ -50,6 +50,7 @@ https://docs.github.com/en/actions/security-guides/encrypted-secrets#creating-en
 > * **rancher_server_admin_password** = "XXXXXXX" (Add a password for the admin user of the Rancher server)
 > * **prefix** = "XXX" (Add a prefix. Will be used before the name of all created resources)
 > * **instance_type** = "Standard_DS4_v2" (Compute instance size used, minimum size "Standard_DS4_v2")
+
 _Remove the quotes ("") when entering the value in the "Secret" input box_
 
 ### Enable Github Actions 
