@@ -110,14 +110,39 @@ workload_node_ip = "YY.YY.YY.YY"
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/nsg-quickstart-portal#create-an-inbound-security-rule
 ```
 
-1. d
+1. Login to Rancher using the following details:
+> Username: admin
+> Password: <rancher_server_admin_password> (value used when creating your GitHub Secrets)
 
-* Follow these steps to download a Kubeconfig file:
+1. Locate the "Cluster" section in the main website (rancher_server_url/dashboard/home), and click "quickstart-azure-custom"
+1. In the top right section click the icon "Download KubeConfig"
+1. Save the file in the environment where you installed all the required tools for this guide.
+1. In your environment, open Visual Studio Code (VSC) and the CLI Terminal
+_Make sure the "kubectl" tools are installed in the VSC Terminal_
+1. Check you have the correct Kubernetes context
+```
+kubectl --kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml config current-context
+```
+* In case everything is correct, you should see the following output in the CLI:
+```
+quickstart-azure-custom
+```
+1. _(Optional)_: Explore the K3S environment by following these commands:
+```
+kubectl --kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml get nodes
+kubectl --kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml config get-contexts
+kubectl --kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml config get-users 
+kubectl --kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml get namespaces
+kubectl --kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml get all --all-namespaces
+```
 
-> https://docs.ranchermanager.rancher.io/v2.5/how-to-guides/advanced-user-guides/manage-clusters/access-clusters/use-kubectl-and-kubeconfig#accessing-clusters-with-kubectl-shell-in-the-rancher-ui
+* Additional information about accessing the Rancher environment:
+```
+https://docs.ranchermanager.rancher.io/v2.5/how-to-guides/advanced-user-guides/manage-clusters/access-clusters/use-kubectl-and-kubeconfig#accessing-clusters-with-kubectl-shell-in-the-rancher-ui
+```
 
-* You may move and rename the file to be your default kubeconfig context or point kubectl to use the downloaded context. Follow these instructions:
-
-> https://jamesdefabia.github.io/docs/user-guide/sharing-clusters/
-
-* You should be able to execute any kubectl command at this point.
+* Another option to access the K3S environment is by moving and renaming the KubeConfig file to your default kubeconfig context. Instructions:
+```
+https://jamesdefabia.github.io/docs/user-guide/sharing-clusters/
+```
+  * You should be able to execute any kubectl command without appending the argument "--kubeconfig <folder_where_you_saved_the_KubeConfig_file>/quickstart-azure-custom.yaml"
