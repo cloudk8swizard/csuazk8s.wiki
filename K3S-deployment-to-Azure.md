@@ -2,7 +2,7 @@
 
 ### This lab is to be used in development environments only.
 
-## Make sure you have all prerequisites needed to follow this guide:
+## Make sure you have all the prerequisites needed to follow this guide:
 ```
 https://github.com/cloudk8swizard/csuazk8s/wiki/Labs-prerequisites
 ```
