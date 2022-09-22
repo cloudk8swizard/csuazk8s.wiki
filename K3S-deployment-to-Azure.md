@@ -72,16 +72,16 @@ _Select option "Allow all actions and reusable workflows"_
 1. Click the workflow name "Deploy K3S in Azure using Github and Terraform"
 1. In the right section of the workflow, expand "Run workflow"
 1. Click the button "Run workflow"
+_Allow the GitHub Action run for several minutes until the workflow finish before moving to the next step_
 
 ### Get the information of your new K3S environment in Azure
 
 1. Go to your Github Organization and select your repository
 1. Under your repository name, click "Actions"
-1. Click workflow "Deploy K3S in Azure using Github and Terraform".
-1. Click the last workflow job.
-1. Click job "Terraform rancher/azure".
-1. Click "Terraform Apply" step.
-1. Go to the end of the step output.
+1. Click workflow "Deploy K3S in Azure using Github and Terraform"
+1. Click the last workflow job under the "workflow run" section (will have the job name "Deploy K3S in Azure using Github and Terraform")
+1. Click "Terraform Apply" step
+1. Go to the end of the step output
 1. Copy and save the following section:
 
 ```
