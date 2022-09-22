@@ -73,6 +73,6 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
                          --role contributor \
                          --scopes /subscriptions/<yourSubscriptionID>
 ```
-> Replace the <yourServicePrincipalName> with a "Service Provider" name of your choice.
-> Replace the <yourSubscriptionID> with your Azure "Subscription ID".
+> * Replace the <yourServicePrincipalName> with a "Service Provider" name of your choice.
+> * Replace the <yourSubscriptionID> with your Azure "Subscription ID".
     4. Copy and save the output. Will be needed in the K3S deployment guide.
