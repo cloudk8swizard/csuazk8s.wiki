@@ -75,7 +75,7 @@ _Select option "Allow all actions and reusable workflows"_
 1. In the right section of the workflow, expand "Run workflow"
 1. Click the button "Run workflow"
 
-_Allow the GitHub Action run for several minutes until the workflow finish before moving to the next step_
+_Allow the GitHub Action run for several minutes until the workflow finish before moving to the next step. The workflow job will display a green check flag if it was successful_
 
 ### Get the information of your new K3S environment in Azure
 
