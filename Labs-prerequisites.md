@@ -78,6 +78,7 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 > * Replace the "yourSubscriptionID" value with your Azure "Subscription ID".
 
     iii. Copy and save the output. Will be needed in the K3S deployment guide. Output example:
+
 ```
 {
   "appId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXX",
