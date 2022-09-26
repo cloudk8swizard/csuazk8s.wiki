@@ -1,6 +1,6 @@
 # Before executing the laboratories, make sure you have the following prerequisites
 
-## The following tools are required if working in a Windows environment
+## The following tools are required if you want to run the laboratories and if you are working in a Windows environment
 
 * **Windows Subsystem for Linux**
 ```
