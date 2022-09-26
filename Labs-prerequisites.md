@@ -67,8 +67,9 @@ _Copy and save the output. Will be needed in the K3S deployment guide._
 
 * **Create a "Service Principal" (SP) with Contributor role in your Azure subscription**
   - Create a Password-based authentication Service Principal:
-  1. Login to Azure Shell or your local CLI with Azure tools
-  2. Run the following command:
+
+1. Login to Azure Shell or your local CLI with Azure tools
+2. Run the following command:
 ```
 az ad sp create-for-rbac --name <yourServicePrincipalName> \
                          --role contributor \
@@ -77,8 +78,7 @@ az ad sp create-for-rbac --name <yourServicePrincipalName> \
 > * Replace the "yourServicePrincipalName" value with a "Service Provider" name of your choice.
 > * Replace the "yourSubscriptionID" value with your Azure "Subscription ID".
 
-    iii. Copy and save the output. Will be needed in the K3S deployment guide. Output example:
-
+3. Copy and save the output. Will be needed in the K3S deployment guide. Output example:
 ```
 {
   "appId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXX",
