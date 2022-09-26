@@ -48,7 +48,7 @@ https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-ne
 
 ## Azure requirements
 
-* **Create an Azure account**
+* **An Azure account with sufficient permissions to create resources**
 ```
 https://learn.microsoft.com/en-us/dotnet/azure/create-azure-account
 ```
