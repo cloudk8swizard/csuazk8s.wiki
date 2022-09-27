@@ -14,6 +14,7 @@ kubectl --kubeconfig quickstart-azure-custom.yaml delete pod nginx
 kubectl --kubeconfig quickstart-azure-custom.yaml run -i --tty busybox --image=busybox -- sh
 kubectl --kubeconfig quickstart-azure-custom.yaml exec -i --tty busybox -- sh
 ```
+
 ###Declarative Interaction
 ```
 1. Deploy manifest:
@@ -22,7 +23,10 @@ kubectl --kubeconfig quickstart-azure-custom.yaml create -f pod-definition.yml
 1.  Review:
 kubectl --kubeconfig quickstart-azure-custom.yaml get pods
 kubectl --kubeconfig quickstart-azure-custom.yaml get pod myapp-pod -o yaml
+```
 
+### Delete created components
+```
 1. Delete POD:
  kubectl --kubeconfig quickstart-azure-custom.yaml delete pod myapp-pod
 ```
