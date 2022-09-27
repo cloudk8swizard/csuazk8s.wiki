@@ -20,4 +20,5 @@ kubectl --kubeconfig quickstart-azure-custom.yaml describe svc myapp-service-ci
 ### Delete objects
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml delete svc myapp-service-ci
+kubectl --kubeconfig quickstart-azure-custom.yaml delete deployment myapp-deployment
 ```
