@@ -5,7 +5,7 @@
 https://github.com/cloudk8swizard/csuazk8s/tree/master/k8syaml
 ```
 
-###Imperative Interaction:
+### Imperative Interaction
 * Interact with Kubernetes
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml run nginx --image=nginx
@@ -16,7 +16,7 @@ kubectl --kubeconfig quickstart-azure-custom.yaml run -i --tty busybox --image=b
 kubectl --kubeconfig quickstart-azure-custom.yaml exec -i --tty busybox -- sh
 ```
 
-###Declarative Interaction
+### Declarative Interaction
 * Deploy manifest:
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml create -f pod-definition.yml
