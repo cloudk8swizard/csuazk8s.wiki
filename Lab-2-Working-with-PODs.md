@@ -4,7 +4,7 @@
 ```
 https://github.com/cloudk8swizard/csuazk8s/tree/master/k8syaml
 ```
-_The previous folder contains the files you will need to create objects declaratively. _
+_The previous folder contains the files you will need to create objects declaratively_
 
 ### Imperative Interaction
 * Interact with Kubernetes
