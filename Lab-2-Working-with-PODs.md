@@ -11,6 +11,7 @@ _The previous folder contains the files you will need to create objects declarat
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml run nginx --image=nginx
 kubectl --kubeconfig quickstart-azure-custom.yaml describe pods nginx
+kubectl --kubeconfig quickstart-azure-custom.yaml logs nginx 
 kubectl --kubeconfig quickstart-azure-custom.yaml get pods -o wide
 kubectl --kubeconfig quickstart-azure-custom.yaml delete pod nginx
 ```
