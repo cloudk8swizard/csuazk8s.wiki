@@ -6,6 +6,7 @@ https://github.com/cloudk8swizard/csuazk8s/tree/master/k8syaml
 ```
 
 ###Imperative Interaction:
+* Interact with Kubernetes
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml run nginx --image=nginx
 kubectl --kubeconfig quickstart-azure-custom.yaml describe pods nginx
@@ -16,17 +17,18 @@ kubectl --kubeconfig quickstart-azure-custom.yaml exec -i --tty busybox -- sh
 ```
 
 ###Declarative Interaction
+* Deploy manifest:
 ```
-1. Deploy manifest:
 kubectl --kubeconfig quickstart-azure-custom.yaml create -f pod-definition.yml
-
-1.  Review:
+```
+* Review:
+```
 kubectl --kubeconfig quickstart-azure-custom.yaml get pods
 kubectl --kubeconfig quickstart-azure-custom.yaml get pod myapp-pod -o yaml
 ```
 
 ### Delete created components
+* Delete POD:
 ```
-1. Delete POD:
  kubectl --kubeconfig quickstart-azure-custom.yaml delete pod myapp-pod
 ```
