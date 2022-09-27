@@ -12,7 +12,7 @@ kubectl --kubeconfig quickstart-azure-custom.yaml create -f service-definition-c
 ```
 _Make sure you add the folder where the kubeconfig file **(quickstart-azure-custom.yaml)** and where the manifests files **(/csuazk8s/k8syaml/)** are located_
 > Example: 
-> kubectl --kubeconfig /folder-where-kubeconfig-is-located/quickstart-azure-custom.yaml create -f /folder-where-kubeconfig-is-located/csuazk8s/k8syaml/manifest-filename.yml
+> kubectl --kubeconfig /folder-where-kubeconfig-is-located/quickstart-azure-custom.yaml create -f /folder-where-manifest-is-located/csuazk8s/k8syaml/manifest-filename.yml
 
 ### Review the created objects
 ```
