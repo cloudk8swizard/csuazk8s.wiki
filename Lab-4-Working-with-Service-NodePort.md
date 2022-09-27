@@ -4,6 +4,7 @@
 ```
 https://github.com/cloudk8swizard/csuazk8s/tree/master/k8syaml
 ```
+_The previous folder contains the files you will need to create objects declaratively. Make sure you add the folder location where the file is in your environment_
 
 ### Create a Service:
 ```
