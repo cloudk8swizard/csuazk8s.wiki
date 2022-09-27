@@ -28,7 +28,7 @@ kubectl --kubeconfig quickstart-azure-custom.yaml get pod myapp-pod -o yaml
 ```
 
 ### Delete created components
-* Delete POD:
+* Delete objects:
 ```
  kubectl --kubeconfig quickstart-azure-custom.yaml delete pod myapp-pod
 ```
