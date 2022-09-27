@@ -20,3 +20,14 @@ kubectl --kubeconfig quickstart-azure-custom.yaml get all
 kubectl --kubeconfig quickstart-azure-custom.yaml describe deployment myapp-deployment
 kubectl --kubeconfig quickstart-azure-custom.yaml describe replicaset myapp-deployment-<copy-replicaset-number>
 ```
+
+### Scale the PODs
+* Scale the PODs to 5
+```
+kubectl --kubeconfig quickstart-azure-custom.yaml scale --replicas=5 deployment myapp-deployment
+```
+
+* Check you have 5 PODs in your environment
+```
+kubectl --kubeconfig quickstart-azure-custom.yaml get pods
+```
