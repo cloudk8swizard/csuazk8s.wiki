@@ -22,7 +22,7 @@ kubectl --kubeconfig quickstart-azure-custom.yaml exec -i --tty busybox -- sh
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml create -f pod-definition.yml
 ```
-_Make sure you add the folder where the kubeconfig file (quickstart-azure-custom.yaml) and where the manifests files (/csuazk8s/k8syaml/) are located_
+_Make sure you add the folder where the kubeconfig file **(quickstart-azure-custom.yaml)** and where the manifests files (/csuazk8s/k8syaml/) are located_
 > Example: 
 > kubectl --kubeconfig /folder-where-kubeconfig-is-located/quickstart-azure-custom.yaml create -f /folder-where-kubeconfig-is-located/csuazk8s/k8syaml/pod-definition.yml
 
