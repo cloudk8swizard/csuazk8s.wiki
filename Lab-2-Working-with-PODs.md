@@ -29,6 +29,7 @@ _Make sure you add the folder where the kubeconfig file **(quickstart-azure-cust
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml get pods
 kubectl --kubeconfig quickstart-azure-custom.yaml get pod myapp-pod -o yaml
+kubectl --kubeconfig quickstart-azure-custom.yaml describe pod myapp-pod
 ```
 
 ### Delete created components
