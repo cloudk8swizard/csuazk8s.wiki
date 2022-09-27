@@ -7,7 +7,7 @@ https://github.com/cloudk8swizard/csuazk8s/tree/master/k8syaml
 _The previous folder contains the files you will need to create objects declaratively_
 
 ### Imperative Interaction
-* Interact with Kubernetes
+* Interact with the PODs
 ```
 kubectl --kubeconfig quickstart-azure-custom.yaml run nginx --image=nginx
 kubectl --kubeconfig quickstart-azure-custom.yaml describe pods nginx
