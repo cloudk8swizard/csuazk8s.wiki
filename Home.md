@@ -14,7 +14,8 @@ https://github.com/cloudk8swizard/csuazk8s/wiki/Labs-prerequisites
 ```
 
 ### Step by Step Deployment Guide:
-
 ```
 https://github.com/cloudk8swizard/csuazk8s/wiki/Lab-1-K3S-deployment-to-Azure
 ```
+
+### In the right sidebar of the main Wiki page you will find the laboratories you can execute in the proper order
